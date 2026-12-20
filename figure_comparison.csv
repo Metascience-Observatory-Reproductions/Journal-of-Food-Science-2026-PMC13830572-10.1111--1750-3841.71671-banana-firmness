@@ -1,0 +1,13 @@
+figure,series,what,n,agree,tolerance,note
+Fig. 11,Firmness Day 1 (N),error-bar ends (mean ± SD),2,2,0.15 N,"published 45.06-51.69, file 45.08-51.69 N"
+Fig. 11,Firmness Day 3 (N),error-bar ends (mean ± SD),2,2,0.15 N,"published 31.94-37.87, file 32.00-37.90 N"
+Fig. 11,Firmness Day 5 (N),error-bar ends (mean ± SD),2,2,0.15 N,"published 19.74-23.27, file 19.83-23.31 N"
+Fig. 11,Firmness Day 7 (N),error-bar ends (mean ± SD),2,2,0.15 N,"published 10.43-12.61, file 10.50-12.60 N"
+Fig. 11,SSC Day 1 (°Brix),error-bar ends (mean ± SD),2,2,0.06 °Brix,"published 5.09-5.82, file 5.09-5.83 °Brix"
+Fig. 11,SSC Day 3 (°Brix),error-bar ends (mean ± SD),2,2,0.06 °Brix,"published 9.89-11.07, file 9.89-11.09 °Brix"
+Fig. 11,SSC Day 5 (°Brix),error-bar ends (mean ± SD),2,2,0.06 °Brix,"published 14.78-16.84, file 14.77-16.83 °Brix"
+Fig. 11,SSC Day 7 (°Brix),error-bar ends (mean ± SD),2,2,0.06 °Brix,"published 17.34-19.40, file 17.31-19.40 °Brix"
+Fig. 12a,Firmness Day 1 (N),file values with a plotted dot at their x,20,14,0.2 N,"20 dots found; file values without a dot: 45.3, 51.5, 52.8, 49.9, 44.9, 48.3; dots without a file value (x, N): 49.2, 46.2, 49.6, 47.8, 45.9, 48.0"
+Fig. 12a,Firmness Day 3 (N),file values with a plotted dot at their x,20,13,0.2 N,"17 dots found; file values without a dot: 37.4, 36.1, 36.4, 34.3, 31.1, 35.8, 35.7; dots without a file value (x, N): 35.0, 32.5, 34.8, 32.7"
+Fig. 12a,Firmness Day 5 (N),file values with a plotted dot at their x,20,14,0.2 N,"19 dots found; file values without a dot: 22.4, 23.7, 20.5, 20.7, 19.3, 23.1; dots without a file value (x, N): 21.9, 20.2, 22.6, 22.2, 22.7"
+Fig. 12a,Firmness Day 7 (N),file values with a plotted dot at their x,20,14,0.2 N,"18 dots found; file values without a dot: 10.0, 11.4, 13.1, 10.7, 10.6, 12.3; dots without a file value (x, N): 11.0, 12.0, 12.9, 11.0"
