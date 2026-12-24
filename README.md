@@ -5,7 +5,7 @@
 - All 20 values of the "Firmness Day 1 (N)" column of Table S1 (Supporting Information, bananas B01–B20) equal the first 20 draws of NumPy's `np.random.default_rng(42)`, as `48.5 + 3.8 × standard_normal`, rounded to 0.1 N.
 - The paper presents them as texture-analyser measurements: "The individual firmness and SSC measurements obtained for the 20 banana samples are provided in Table S1." No sentence in the article or the Supporting Information says that any value was simulated.
 - The Day-1 summary in the Results, "48.39 ± 3.31 N", and the Day-1 bar of Figure 11 are the mean ± SD of these 20 generated values.
-- The other seven columns (firmness on Days 3, 5, 7; SSC on Days 1–7) are not reproduced, but six of them, or their changes from the previous day, correlate with the next draws of the same stream in column order (r = +0.56 to +1.00; SSC Day 3 does not, observation 3): Day 3 / Day 1 correlates +0.98 with draws 20–39, and SSC Day 7 − SSC Day 5 is within rounding of 2.7 + 0.55 × draws 140–159 for all 20 bananas.
+- The other seven columns (firmness on Days 3, 5, 7; SSC on Days 1–7) are not reproduced, but six of them, or their ratios to or changes from the previous day, correlate with the next draws of the same stream in column order (r = +0.56 to +1.00; SSC Day 3 does not, observation 3): Day 3 / Day 1 correlates +0.98 with draws 20–39, and SSC Day 7 − SSC Day 5 is within rounding of 2.7 + 0.55 × draws 140–159 for all 20 bananas.
 
 ## Paper
 
