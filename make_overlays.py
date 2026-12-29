@@ -29,6 +29,10 @@ from scipy.cluster.vq import kmeans2
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 HERE = Path(__file__).resolve().parent
 PDF = HERE / "sources" / "10.1111--1750-3841.71671.pdf"
 OUT = HERE / "overlays"

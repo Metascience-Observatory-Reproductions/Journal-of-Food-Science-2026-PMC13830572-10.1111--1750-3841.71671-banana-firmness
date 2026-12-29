@@ -216,6 +216,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, exact generated value and difference for each of the 20 cells |
 | `checks.py` | summaries, relations of the other columns to the stream, figure comparison |
 | `make_overlays.py` | draws Table S1 on Figures 11 and 12a; writes `overlays/` and `figure_comparison.csv` (needs the article PDF in `sources/`) |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv` | per-series agreement between the figures and Table S1 |
 | `overlays/` | `figure_11_overlay.png`, `figure_12a_overlay.png` |
 | `screen/` | the columns and derived columns screened, and the screen's output |
@@ -228,7 +229,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 
