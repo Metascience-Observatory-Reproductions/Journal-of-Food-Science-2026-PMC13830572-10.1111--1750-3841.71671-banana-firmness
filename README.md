@@ -233,4 +233,4 @@ python make_overlays.py   # first downloads what it reads into sources/ (fetch_s
 cd rngdetect_replay_kit && python replay.py
 ```
 
-**Funding stated** (Funding). "The authors have nothing to report."
+**Funding stated** (Funding; Acknowledgements). "The authors have nothing to report." "Open access funding enabled and organized by CNUDST."
